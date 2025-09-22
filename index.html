@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Card Editor</title>
+  <link href="./style.css" rel="stylesheet">
+</head>
+
+<body>
+  <div class="main">
+    <div class="card-nav">
+      <button type="button" id="prevCard" onclick="prevCard()">&lt;</button>
+
+      <div class="cardWrapper " id="cardWrapper">
+        <div class="card" id="card1">
+          <p class="editableText">we invite you an your familys gaclious presence abd blesing</p>
+        </div>
+        <div class="card" id="card2">
+          <p class="editableText">its the secound page of card</p>
+        </div>
+        <div class="card" id="card3">
+          <p class="editableText">its last page of card</p>
+          <p class="editableText" id="card3Text">you can add text or other information</p>
+        </div>
+      </div>
+
+      <button type="button" id="nextCard" onclick="nextCard()">&gt;</button>
+    </div>
+
+
+
+    <div class="content">
+      <div class="addTextImage" id="addTextBtn">
+        <button type="button" class="btn" onclick="addNewText()">Add Text</button>
+        <button type="button" class="btn">Add Img</button>
+      </div>
+
+      <div class="features" id="featuresDiv">
+        <div class="textArea">
+          <label for="newText">Language
+            <textarea id="newText" placeholder="Enter new text"></textarea>
+          </label>
+        </div>
+
+        <span class="fontChoice">
+          <select id="fontSelect" title="Choose font for the text">
+            <option value="Arial, sans-serif" class="font-arial">Arial</option>
+            <option value="'Pacifico', cursive" class="font-pacifico">Pacifico</option>
+            <option value="'Courier New', monospace" class="font-courier">Courier New</option>
+            <option value="'Times New Roman', serif" class="font-times">Times New Roman</option>
+            <option value="Georgia, serif" class="font-georgia">Georgia</option>
+            <option value="Verdana, sans-serif" class="font-verdana">Verdana</option>
+            <option value="Tahoma, sans-serif" class="font-tahoma">Tahoma</option>
+            <option value="'Trebuchet MS', sans-serif" class="font-trebuchet">Trebuchet MS</option>
+            <option value="Impact, sans-serif" class="font-impact">Impact</option>
+            <option value="'Comic Sans MS', cursive, sans-serif" class="font-comic">Comic Sans MS</option>
+            <option value="Roboto, sans-serif" class="font-roboto">Roboto</option>
+            <option value="'Lobster', cursive" class="font-lobster">Lobster</option>
+          </select>
+
+
+
+
+          <select id="fontWeightSelect" title="Choose font weight for the text">
+            <option value="100">Thin</option>
+            <option value="300">Light</option>
+            <option value="400" selected>Regular</option>
+            <option value="700">Bold</option>
+            <option value="bolder">Bolder</option>
+            <option value="lighter">Lighter</option>
+          </select>
+        </span>
+
+        <span class="fontColor">
+          <label for="colorPicker">
+            <input type="color" id="colorPicker" value="#3b2c2c" title="Choose text color"> Color
+          </label>
+
+          <label for="fontSizeSelect">
+            <select id="fontSizeSelect" title="Choose font size for the text">
+              <option value="12px">12</option>
+              <option value="14px">14</option>
+              <option value="16px" selected>16</option>
+              <option value="18px">18</option>
+              <option value="20px">20</option>
+              <option value="24px">24</option>
+              <option value="28px">28</option>
+              <option value="32px">32</option>
+              <option value="36px">36</option>
+              <option value="40px">40</option>
+            </select> Font Size
+          </label>
+
+          <label for="alignSelect">
+            <select id="alignSelect">
+              <option value="left">Left</option>
+              <option value="center">Center</option>
+              <option value="right">Right</option>
+              <option value="justify">Justify</option>
+            </select> Alignment
+          </label>
+
+          <label for="lineHeightSelect">
+            <select id="lineHeightSelect" title="Choose line height">
+              <option value="1">1 (Normal)</option>
+              <option value="1.2" selected>1.2</option>
+              <option value="1.5">1.5</option>
+              <option value="1.8">1.8</option>
+              <option value="2">2</option>
+              <option value="2.5">2.5</option>
+            </select> Line Height
+          </label>
+        </span>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </div>
+</body>
+
+</html>
